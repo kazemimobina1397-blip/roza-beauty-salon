@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سالن زیبایی رُزا | خدمات، نمونه‌کارها و رزرو نوبت</title>
+  <meta name="description" content="خدمات مو، ناخن، پوست، مژه و ابرو و میکاپ سالن زیبایی رُزا را ببینید، قیمت‌ها را مقایسه کنید و با متخصص دلخواهتان نوبت بگیرید.">
+  <meta name="theme-color" content="#fff6f9">
+  <link rel="icon" type="image/svg+xml" href="rose.svg">
+  <link rel="preload" href="vazir.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="images/roza.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="booking.css">
+  <script defer src="data.js"></script>
+  <script defer src="theme.js"></script>
+  <script defer src="booking.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#services">رفتن به خدمات</a>
+  <header class="topbar">
+    <div class="wrap header-inner">
+      <button id="menu-toggle" class="circle-btn" aria-controls="navigation" aria-expanded="false" aria-label="باز کردن منو"><span data-icon="menu"></span></button>
+      <a class="brand" href="#home" aria-label="رُزا، صفحه اصلی">
+        <img src="rose.svg" width="56" height="56" alt="">
+        <span><b>رُزا <i></i> سالن زیبایی</b><small lang="en" dir="ltr">ROZA BEAUTY SALON</small></span>
+      </a>
+      <nav id="navigation" aria-label="منوی اصلی">
+        <a href="#home" aria-current="location">صفحه اصلی</a>
+        <a href="#services">خدمات و قیمت‌ها</a>
+        <a href="#gallery">نمونه‌کارها</a>
+        <a href="#about">درباره رُزا</a>
+        <a href="#contact">آدرس و تماس</a>
+      </nav>
+      <div class="header-actions">
+        <a class="phone" data-phone href="#contact"><span data-icon="phone"></span><bdi dir="ltr"></bdi></a>
+        <a class="btn btn-primary" href="#booking" aria-label="رزرو نوبت"><span data-icon="calendar"></span><span>رزرو نوبت</span></a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="intro">
+      <div class="wrap hero">
+        <div class="hero-copy">
+          <div class="tag"><span data-icon="sparkles"></span> خدمات تخصصی زیبایی بانوان</div>
+          <h1>زیبایی به سبک شما،<br><span>با امضای <em>رُزا<svg viewBox="0 0 154 18" preserveAspectRatio="none" aria-hidden="true"><path d="M151 15C120 3 55 0 4 11C40 -2 117 -3 151 15Z"/><path d="M21 15Q93 2 141 17Q85 6 21 15Z"/></svg></em></span></h1>
+          <p>از کوتاهی و حالت‌دهی مو تا میکاپ، ناخن، مراقبت پوست و زیبایی مژه و ابرو، همه در کنار هم در سالن زیبایی رُزا.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking"><span data-icon="calendar"></span>رزرو آنلاین نوبت<span data-icon="arrowLeft"></span></a>
+            <a class="btn btn-outline" href="#services">مشاهده خدمات و قیمت‌ها</a>
+          </div>
+          <div class="hero-info">
+            <div class="detail">
+              <span class="icon-bg" data-icon="clock"></span>
+              <div><b>ساعت کاری</b><small>شنبه تا پنجشنبه، ۹ تا ۱۹</small></div>
+            </div>
+            <a class="detail" href="#contact">
+              <span class="icon-bg" data-icon="pin"></span>
+              <div><b>آدرس سالن</b><small data-address></small></div>
+            </a>
+          </div>
+        </div>
+        <div class="feature" role="region" aria-label="تصاویر خدمات رُزا" aria-roledescription="اسلایدشو">
+          <span class="side-label" lang="en" dir="ltr">BEAUTY IN EVERY DETAIL</span>
+          <span class="glint glint-top" data-icon="star"></span>
+          <span class="glint glint-bottom" data-icon="star"></span>
+          <div class="feature-frame">
+            <img id="feature-photo" width="1152" height="1152" fetchpriority="high" src="images/roza.webp" alt="میکاپ با طیف رنگ‌های ملایم و موهای موج‌دار">
+            <div class="feature-label">
+              <a id="feature-link" href="#services" aria-live="polite" aria-atomic="true"></a>
+              <div class="slide-controls">
+                <button class="circle-btn" data-slide="-1" aria-label="تصویر قبلی"><span data-icon="chevronRight"></span></button>
+                <button class="circle-btn" data-slide="1" aria-label="تصویر بعدی"><span data-icon="chevronLeft"></span></button>
+              </div>
+            </div>
+          </div>
+          <button class="inset-photo" data-slide="1" aria-label="نمایش تصویر خدمات ناخن"><img id="feature-next" src="images/gel.webp" width="200" height="240" alt=""></button>
+        </div>
+      </div>
+      <div class="ribbon"><div class="wrap" id="shortcuts"></div></div>
+    </section>
+
+    <section id="services" class="wrap block">
+      <div class="section-title">
+        <div>
+          <div class="eyebrow" lang="en">ROZA SERVICES</div>
+          <h2>خدمات زیبایی رُزا</h2>
+        </div>
+        <button class="btn btn-outline" id="price-list"><span data-icon="list"></span>لیست کامل قیمت‌ها</button>
+      </div>
+      <div id="service-cards"></div>
+    </section>
+
+    <section id="gallery" class="block">
+      <div class="wrap">
+        <div class="section-title">
+          <div>
+            <div class="eyebrow" lang="en">OUR PORTFOLIO</div>
+            <h2>گالری نمونه‌کارها</h2>
+          </div>
+          <button class="btn btn-outline" id="view-toggle" aria-pressed="false"></button>
+        </div>
+        <div class="filters" role="group" aria-label="فیلتر نمونه‌کارها"></div>
+        <div id="photos"></div>
+        <p class="gallery-note">تصاویر این گالری برای ایده گرفتن با هوش مصنوعی ساخته شده‌اند.</p>
+      </div>
+    </section>
+
+    <section class="block wrap about" id="about">
+      <div class="about-photo">
+        <img src="images/about.webp" width="1000" height="511" loading="lazy" alt="گل رز و قیچی آرایشگری روی پارچه ساتن">
+        <span lang="en">Roza</span>
+      </div>
+      <div class="about-copy">
+        <div class="eyebrow" lang="en">ABOUT ROZA</div>
+        <h2>درباره سالن رُزا</h2>
+        <p>در رُزا انتخاب مدل از یک گفت‌وگو شروع می‌شود. از رنگ دلخواهتان تا وقتی که برای رسیدگی به موهایتان دارید، برای ما مهم است. قبل از شروع، مدل و جزئیاتش را با هم انتخاب می‌کنیم.</p>
+        <h3>متخصصان رُزا</h3>
+        <div id="specialists"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="block">
+      <div class="wrap contact-layout">
+        <div>
+          <div class="eyebrow" lang="en">LOCATION & CONTACT</div>
+          <h2>آدرس و تماس با رُزا</h2>
+          <p id="demo-note" hidden>نشانی و شمارهٔ تماس فعلاً نمونه‌اند.</p>
+          <div class="contact-grid">
+            <a href="#map" class="detail"><span class="icon-bg" data-icon="pin"></span><span><b>نشانی سالن</b><small data-address></small></span></a>
+            <a class="detail" data-phone href="#contact"><span class="icon-bg" data-icon="phone"></span><span><b>تلفن سالن</b><bdi dir="ltr"></bdi></span></a>
+            <div class="detail"><span class="icon-bg" data-icon="clock"></span><span><b>ساعت کاری</b><small>شنبه تا پنجشنبه، ۹ تا ۱۹<br>جمعه‌ها تعطیل</small></span></div>
+            <a class="detail" id="contact-action" href="#booking"><span class="icon-bg" data-icon="calendar"></span><span><b>رزرو آنلاین</b><small>مشاهده زمان‌های آزاد</small></span></a>
+          </div>
+        </div>
+        <div id="map">
+          <svg viewBox="0 0 600 400" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><pattern id="streets" patternTransform="rotate(-16)" width="95" height="65" patternUnits="userSpaceOnUse"><path d="M0 65V0H95" stroke="white" stroke-width="9"/></pattern></defs>
+            <path fill="#f3dde4" d="M0 0h600v400H0z"/>
+            <path fill="#dedfd3" d="M15 140l80-23 23 68-87 23zm410 22 118-34 34 119-116 32z"/>
+            <path fill="url(#streets)" d="M0 0h600v400H0z"/>
+            <path stroke="#fff9f9" stroke-width="23" d="M-50 320q197-25 342-126t350-105M64 -20q167 116 156 467M355-35q-123 243 100 479"/>
+            <path stroke="#e1afbd" stroke-width="3" stroke-dasharray="7 8" d="M-50 320q197-25 342-126t350-105"/>
+          </svg>
+          <div class="map-pin"><span data-icon="pin"></span>سالن زیبایی رُزا</div>
+          <div class="map-bar"><span data-address></span><a id="directions" class="btn" target="_blank" rel="noopener noreferrer"><span data-icon="navigation"></span>مسیریابی</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="block wrap">
+      <div class="eyebrow" lang="en">ONLINE APPOINTMENT</div>
+      <h2>رزرو آنلاین نوبت</h2>
+      <div id="booking-panel"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-main">
+        <a class="brand" href="#home"><img src="rose.svg" width="52" height="52" alt=""><span><b>رُزا <i></i> سالن زیبایی</b><small lang="en" dir="ltr">ROZA BEAUTY SALON</small></span></a>
+        <div class="footer-nav"><a href="#services">خدمات و قیمت‌ها</a><a href="#gallery">نمونه‌کارها</a><a href="#about">درباره رُزا</a><a href="#contact">آدرس و تماس</a><a href="#booking">رزرو نوبت</a></div>
+        <a class="circle-btn" href="#home" aria-label="بازگشت به بالای صفحه"><span data-icon="arrowUp"></span></a>
+      </div>
+      <div class="footer-end"><small>© تمامی حقوق برای سالن زیبایی رُزا محفوظ است.</small><small>شنبه تا پنجشنبه، ساعت ۹ تا ۱۹</small></div>
+    </div>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="modal-heading">
+    <button class="circle-btn dismiss" aria-label="بستن" autofocus><span data-icon="close"></span></button>
+    <div id="modal-content"></div>
+  </dialog>
+  <noscript>برای مشاهدهٔ قیمت‌ها و ثبت نوبت، جاوااسکریپت مرورگرتان را فعال کنید.</noscript>
+</body>
+</html>
